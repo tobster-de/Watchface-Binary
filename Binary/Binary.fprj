@@ -1,5 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FaceProject DeviceType="362" Id="">
-	<Screen Title="" Bitmap="">
+<?xml version="1.0" ?>
+<FaceProject DeviceType="362" Id="167210065">
+	<Screen Title="Binary" Bitmap="preview_default.png">
+		<Widget Shape="42" Name="battery" X="10" Y="10" Width="446" Height="446" Alpha="196" Visible_Src="0" Rotate_xc="223" Rotate_yc="223" Radius="215" Line_Width="5" Butt_cap_ending_style_En="0" StartAngle="0" EndAngle="360" Range_Min="0" Range_Max="100" Range_MinStep="1" Range_Step="1" Background_ImageName="" Foreground_ImageName="arc.png" Range_Max_Src="0" Range_Val_Src="841"/>
+		<Widget Shape="32" Name="hourhigh" BitmapList="hhigh_0.png|hhigh_1.png|hhigh_2.png|hhigh_0.png|hhigh_0.png|hhigh_0.png|hhigh_0.png|hhigh_0.png|hhigh_0.png|hhigh_0.png" X="127" Y="127" Width="48" Height="48" Alpha="255" Visible_Src="0" Digits="1" Alignment="0" Value_Src="1000911" Spacing="0" Blanking="0"/>
+		<Widget Shape="32" Name="hourlow" BitmapList="low_0.png|low_1.png|low_2.png|low_3.png|low_4.png|low_5.png|low_6.png|low_7.png|low_8.png|low_9.png" X="183" Y="127" Width="48" Height="48" Alpha="255" Visible_Src="0" Digits="1" Alignment="0" Value_Src="911" Spacing="0" Blanking="0"/>
+		<Widget Shape="32" Name="minutehigh" BitmapList="mhigh_0.png|mhigh_1.png|mhigh_2.png|mhigh_3.png|mhigh_4.png|mhigh_5.png|mhigh_0.png|mhigh_0.png|mhigh_0.png|mhigh_0.png" X="239" Y="127" Width="48" Height="48" Alpha="255" Visible_Src="0" Digits="1" Alignment="0" Value_Src="1211" Spacing="0" Blanking="0"/>
+		<Widget Shape="32" Name="minutelow" BitmapList="low_0.png|low_1.png|low_2.png|low_3.png|low_4.png|low_5.png|low_6.png|low_7.png|low_8.png|low_9.png" X="295" Y="127" Width="48" Height="48" Alpha="255" Visible_Src="0" Digits="1" Alignment="0" Value_Src="1111" Spacing="0" Blanking="0"/>
 	</Screen>
 </FaceProject>
